@@ -1,0 +1,17 @@
+test_anisotropic (test_preflight.Preflight.test_anisotropic) ... ok
+test_bad_inputs (test_preflight.Preflight.test_bad_inputs) ... ok
+test_exact_boundary (test_preflight.Preflight.test_exact_boundary) ... ok
+test_fit_page (test_preflight.Preflight.test_fit_page) ... ok
+test_good (test_preflight.Preflight.test_good) ... ok
+test_grid (test_preflight.Preflight.test_grid) ... ok
+test_malformed (test_preflight.Preflight.test_malformed) ... ok
+test_margins_invalid (test_preflight.Preflight.test_margins_invalid) ... ok
+test_missing_calibration (test_preflight.Preflight.test_missing_calibration) ... ok
+test_overflow_on_actual_print (test_preflight.Preflight.test_overflow_on_actual_print) ... ok
+test_oversize (test_preflight.Preflight.test_oversize) ... ok
+test_tolerance_boundary (test_preflight.Preflight.test_tolerance_boundary) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.018s
+
+OK

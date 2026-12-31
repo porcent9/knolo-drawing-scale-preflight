@@ -1,0 +1,23 @@
+memory: no directory found.
+transcripts: no directory found.
+files: opt-in, left empty.
+{
+  "ok": true,
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "receiptId": "qr_8f0d9fd2f9cc41adb3abffab",
+  "byteSha256": "030a2defc6456a8eed54dba5f6ee995598a645513f9629501d93aef93e53313b",
+  "stateRoot": "sha256-f9bc7c2ad8941a56c1f184ed28a675ffdf089fa90b4c725523842753dd739557",
+  "principal": "box:reader",
+  "redactedCaller": true,
+  "integrity": "record-and-replay",
+  "decision": "allow"
+}
+{
+  "version": "knolo-verified-answer-v1",
+  "bundleSha256": "sha256-d0aa5fae60bd27b52019c4dd2d3de6ea48367d1d521924056364fd119572ca51",
+  "pack": {
+    "byteSha256": "030a2defc6456a8eed54dba5f6ee995598a645513f9629501d93aef93e53313b",
+    "stateRoot": "sha256-f9bc7c2ad8941a56c1f184ed28a675ffdf089fa90b4c725523842753dd739557"
+  }
+}
